@@ -1,0 +1,80 @@
+# E-commerce Application Requirements
+
+## System Requirements
+
+### Java Development Kit (JDK)
+- Version: 8 or later (recommended: JDK 11+)
+- Download: https://www.oracle.com/java/technologies/downloads/
+
+### Database
+- MySQL Server 5.7 or later
+- MySQL Connector/J (JDBC driver)
+- Database name: ecommerce_db
+
+### Development Environment
+- NetBeans IDE 8.2 or later (recommended)
+- Alternative: Eclipse or IntelliJ IDEA with Swing support
+
+## Dependencies
+
+### Java Standard Library
+- java.sql.* (JDBC)
+- javax.swing.* (GUI components)
+- java.awt.* (Graphics and layout)
+- java.io.* (File operations)
+- java.util.* (Collections and utilities)
+
+### External Libraries
+- MySQL Connector/J (mysql-connector-java)
+  - Version: 8.0.33 or later
+  - Maven: com.mysql:mysql-connector-j:8.0.33
+  - Download: https://dev.mysql.com/downloads/connector/j/
+
+## Runtime Requirements
+
+### Operating System
+- Windows 10/11
+- macOS 10.14 or later
+- Linux (Ubuntu 18.04+, CentOS 7+, or equivalent)
+
+### Memory Requirements
+- Minimum RAM: 2GB
+- Recommended RAM: 4GB or more
+- Disk Space: 100MB for application + database storage
+
+### Database Configuration
+- MySQL port: 3306 (default)
+- Database user: root (or configured user)
+- Database password: (set in Database.java)
+
+## Optional Dependencies
+
+### For Enhanced Functionality
+- Apache Commons IO (for file operations)
+- Gson or Jackson (for JSON processing)
+- Log4j or SLF4J (for logging)
+
+### For Testing
+- JUnit 4 or 5 (unit testing framework)
+- Mockito (mocking framework for testing)
+
+## Build Tools (Optional)
+- Apache Maven (for dependency management)
+- Gradle (alternative build system)
+- Ant (legacy build system - already configured)
+
+## Security Requirements
+- Password encryption (MD5 hashing implemented)
+- Input validation for user registration
+- SQL injection prevention (prepared statements)
+- File system security for image uploads
+
+## Network Requirements
+- Local network access for database connection
+- Internet access (optional, for downloading dependencies)
+
+## Development Tools
+- Git (version control)
+- IDE with Java Swing support
+- MySQL Workbench (database management)
+- Postman (API testing, if REST endpoints added)
